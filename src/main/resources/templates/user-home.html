@@ -1,0 +1,226 @@
+<!-- <!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>User Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .logout-btn {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .logout-btn:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Welcome, <span th:text="${session.user.name}">User</span>!</h1>
+            <form action="/logout" method="post">
+                <button type="submit" class="logout-btn">Logout</button>
+            </form>
+        </div>
+        <div class="content">
+            <div class="message" id="messageDiv" th:if="${session.pass!=null || session.fail!=null}">
+                <h2 style="color: green;" th:text="${session.pass}"></h2>
+                <h2 style="color: red;" th:text="${session.fail}"></h2>
+                <span th:text="${@messageRemover.remove()}"></span>
+            </div>
+
+            <p>This is your secure home page. You are successfully logged in.</p>
+        </div>
+    </div>
+</body>
+
+<script>
+    setTimeout(function () {
+        document.getElementById('messageDiv').style.display = 'none';
+    }, 2000);
+</script>
+
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard - Vidyapeeta</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fc;
+      display: flex;
+    }
+
+    .sidebar {
+      width: 240px;
+      background-color: #003366;
+      color: #fff;
+      height: 100vh;
+      padding-top: 40px;
+      position: fixed;
+      left: 0;
+      top: 0;
+      box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 30px;
+      transition: background 0.3s;
+    }
+
+    .sidebar a:hover {
+      background-color: #0055cc;
+    }
+
+    .main {
+      margin-left: 240px;
+      padding: 40px;
+      flex: 1;
+    }
+
+    .header {
+      background-color: #ffffff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .header h1 {
+      font-size: 28px;
+      color: #003366;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 20px 25px;
+      border-radius: 10px;
+      flex: 1;
+      min-width: 260px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #004080;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #444;
+      font-size: 16px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 60px;
+      color: #888;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Vidyapeeta</h2>
+    <a href="/student/home">Dashboard</a>
+    <a href="/student/profile">My Profile</a>
+    <a href="/student/courses">My Courses</a>
+    <a href="/student/grades">My Grades</a>
+    <a href="/student/notifications">Notifications</a>
+    <a href="/logout">Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Welcome, Student</h1>
+      <p>Explore your academic dashboard below.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Enrolled Courses</h3>
+        <p>6 Active Courses</p>
+      </div>
+      <div class="card">
+        <h3>Upcoming Exams</h3>
+        <p>2 in the next 7 days</p>
+      </div>
+      <div class="card">
+        <h3>Assignment Deadlines</h3>
+        <p>3 pending assignments</p>
+      </div>
+      <div class="card">
+        <h3>Notifications</h3>
+        <p>5 new updates</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      &copy; 2025 Vidyapeeta Student Portal. All rights reserved.
+    </div>
+  </div>
+
+</body>
+</html>
+

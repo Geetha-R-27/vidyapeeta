@@ -1,0 +1,60 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-section {
+  background: url('https://www.edindia.org/wp-content/uploads/2023/06/banner-1.jpg') center center/cover no-repeat;
+  height: 70vh;
+}
+
+.modal-content {
+  border-radius: 1rem;
+}
+
+form label {
+  font-weight: bold;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+.container img {
+  border-radius: 50px;
+  height: 150px;
+  width: auto;
+  object-fit: cover;
+  margin: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.05);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.container .partner-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.programs-section img {
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.card {
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EDU Platform</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">EDUPlatform</a>
+      <button class="btn btn-light ms-auto" onclick="openModal()">Login / Register</button>
+      <a href="#teachers-section" class="btn btn-primary">Teachers</a>
+
+    </div>
+  </nav>
+
+    <!-- Carousel -->
+  <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://media.istockphoto.com/id/1324689337/photo/indian-village-government-school-girls-operating-laptop-computer-system-at-rural-area-in-india.jpg?s=612x612&w=0&k=20&c=yXYV73UwR6ZXOhcxv96TVNLH_A3AvL55qjaA3BRSDPY=" class="d-block w-100" alt="..." height="600" width="500"/>
+      </div>
+      <div class="carousel-item">
+        <img src="https://digitallearning.eletsonline.com/wp-content/uploads/2011/05/Rural-Development-Through-e-Learning.jpg" height="600" width="500" class="d-block w-100" alt="..." />
+      </div>
+            <div class="carousel-item">
+        <img src="https://media.gettyimages.com/id/512712990/video/primary-school-students-with-teacher-in-class-using-laptops-outdoor.jpg?s=640x640&k=20&c=3TWonklW7STgoV0PUK8y854vE3Y98roOc_KgrSiiMbo=" height="600" width="500" class="d-block w-100" alt="..." />
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="hero-section d-flex align-items-center justify-content-center text-white text-center">
+    <div data-aos="fade-up">
+      <h1>Transforming Education for Every Child</h1>
+      <p>Empowering educators, enriching student learning experiences.</p>
+      <button class="btn btn-warning mt-3" onclick="openModal()">Get Started</button>
+    </div>
+  </header>
+
+  <!-- Mission Section -->
+  <section class="info-section text-center p-5" data-aos="fade-up">
+    <div class="container">
+      <h2>Our Mission</h2>
+      <p class="lead">We bridge the education gap with innovative tech-enabled support for teachers and students.</p>
+    </div>
+  </section>
+
+  <!-- Impact Counters -->
+  <section class="stats-section py-5 bg-light text-center" data-aos="zoom-in">
+    <div class="container">
+      <h2>Our Impact</h2>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <h3><span class="counter" data-count="500">0</span>+</h3>
+          <p>Schools Supported</p>
+        </div>
+        <div class="col-md-4">
+          <h3><span class="counter" data-count="1200">0</span>+</h3>
+          <p>Teachers Empowered</p>
+        </div>
+        <div class="col-md-4">
+          <h3><span class="counter" data-count="30000">0</span>+</h3>
+          <p>Students Benefited</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <!-- Programs Section -->
+<section class="programs-section py-5 bg-white">
+  <div class="container text-center">
+    <h2 class="mb-4">Our Programs</h2>
+    <p class="mb-5 text-muted">Explore our key education initiatives designed to empower teachers and students across diverse learning needs.</p>
+
+    <div class="row g-4">
+      <!-- Program 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" class="card-img-top p-4" alt="Teacher Training">
+          <div class="card-body">
+            <h5 class="card-title">Teacher Training</h5>
+            <p class="card-text">Workshops and modules to upskill educators with new teaching methodologies.</p>
+          </div>
+        </div>
+      </div>
+
+    
+
+      <!-- Program 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135789.png" class="card-img-top p-4" alt="Digital Learning">
+          <div class="card-body">
+            <h5 class="card-title">Digital Learning</h5>
+            <p class="card-text">Interactive content and video-based curriculum for students in rural and urban areas.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135765.png" class="card-img-top p-4" alt="Mentorship">
+          <div class="card-body">
+            <h5 class="card-title">Student Mentorship</h5>
+            <p class="card-text">Guided mentorship programs to build confidence, skills, and career paths.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+
+  <!-- Partners -->
+<section class="bg-light p-5" data-aos="fade-right">
+  <div class="container text-center">
+    <h2>Our Partners</h2>
+    <p>We collaborate with government bodies, NGOs, and CSR partners to expand our educational reach.</p>
+
+    <div class="partner-images">
+      <img src="https://res.cloudinary.com/vistaprint/images/c_scale,w_448,h_419,dpr_2/f_auto,q_auto/v1705305222/ideas-and-advice-prod/en-us/1_b7VSOLyjhvKhJIvKkEhpog-e1600090260478/1_b7VSOLyjhvKhJIvKkEhpog-e1600090260478.jpeg?_i=AA" alt="Partner 1">
+
+      <img src="https://images-platform.99static.com//NnfsZfhWECwMKeuj4yxeInkbKN8=/0x126:874x1000/fit-in/500x500/99designs-contests-attachments/35/35657/attachment_35657633" alt="Partner 2">
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 EDUPlatform | Empowering through Education
+  </footer>
+
+  <!-- Login/Register Modal -->
+  <div class="modal fade" id="authModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4">
+        <div class="modal-header">
+          <h5 class="modal-title">Login / Register</h5>
+          <button type="button" class="btn-close" onclick="closeModal()"></button>
+        </div>
+        <div class="modal-body">
+          <form onsubmit="event.preventDefault(); alert('Form Submitted!')">
+            <div class="mb-3">
+              <label>Email address</label>
+              <input type="email" class="form-control" required placeholder="Enter email">
+            </div>
+            <div class="mb-3">
+              <label>Password</label>
+              <input type="password" class="form-control" required placeholder="Enter password">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+            <hr>
+            <button type="button" class="btn btn-outline-secondary w-100">Register</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

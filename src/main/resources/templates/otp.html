@@ -1,0 +1,205 @@
+<!-- <!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>OTP Verification</title>
+    <style>
+        .container {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .otp-input {
+            width: 200px;
+            padding: 10px;
+            margin: 20px 0;
+            font-size: 16px;
+        }
+
+        .submit-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .error-message {
+            color: red;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>OTP Verification</h2>
+        <form action="/otp" method="post">
+
+            <div class="message" id="messageDiv" th:if="${session.pass!=null || session.fail!=null}">
+                <h2 style="color: green;" th:text="${session.pass}"></h2>
+                <h2 style="color: red;" th:text="${session.fail}"></h2>
+                <span th:text="${@messageRemover.remove()}"></span>
+            </div>
+
+            <div>
+                <p>Please enter the OTP sent to your email/phone</p>
+                <input type="text" name="otp" class="otp-input" maxlength="6" pattern="[0-9]{6}"
+                    title="Please enter 6 digit OTP" required>
+            </div>
+            <button type="submit" class="submit-btn">Verify OTP</button>
+        </form>
+    </div>
+    <script>
+        setTimeout(function () {
+            document.getElementById('messageDiv').style.display = 'none';
+        }, 2000);
+    </script>
+
+</body>
+
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>OTP Verification - Vidyapeeta</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e3f2fd, #bbdefb);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .otp-container {
+      background-color: #fff;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .otp-container h2 {
+      color: #003366;
+      margin-bottom: 10px;
+      font-size: 26px;
+    }
+
+    .otp-container p {
+      color: #666;
+      font-size: 15px;
+      margin-bottom: 30px;
+    }
+
+    .otp-input {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .otp-input input {
+      width: 50px;
+      height: 50px;
+      text-align: center;
+      font-size: 20px;
+      border: 2px solid #cfd8dc;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s ease;
+    }
+
+    .otp-input input:focus {
+      border-color: #0077cc;
+    }
+
+    .submit-btn {
+      margin-top: 30px;
+      padding: 12px 20px;
+      width: 100%;
+      font-size: 16px;
+      background-color: #0077cc;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #005fa3;
+    }
+
+    .resend-link {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #0077cc;
+      display: block;
+      text-decoration: none;
+    }
+
+    .resend-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <form class="otp-container" action="/otp" method="post">
+    <h2>OTP Verification</h2>
+    <p>Please enter the 6-digit code sent to your email.</p>
+
+    <div class="otp-input">
+      <input type="text" name="otp1" maxlength="1" required oninput="moveToNext(this, 'otp2')">
+      <input type="text" name="otp2" maxlength="1" required oninput="moveToNext(this, 'otp3')" id="otp2">
+      <input type="text" name="otp3" maxlength="1" required oninput="moveToNext(this, 'otp4')" id="otp3">
+      <input type="text" name="otp4" maxlength="1" required oninput="moveToNext(this, 'otp5')" id="otp4">
+      <input type="text" name="otp5" maxlength="1" required oninput="moveToNext(this, 'otp6')" id="otp5">
+      <input type="text" name="otp6" maxlength="1" required id="otp6">
+    </div>
+
+    <script>
+      function moveToNext(current, nextFieldId) {
+        if (current.value.length === 1) {
+          const nextField = document.getElementById(nextFieldId);
+          if (nextField) {
+            nextField.focus();
+          }
+        }
+      }
+    </script>
+
+    <button type="submit" class="submit-btn">Verify OTP</button>
+
+    <a href="/resend-otp" class="resend-link">Resend OTP</a>
+    <div class="message" id="messageDiv" th:if="${session.pass!=null || session.fail!=null}">
+      <h2 style="color: green;" th:text="${session.pass}"></h2>
+      <h2 style="color: red;" th:text="${session.fail}"></h2>
+      <span th:text="${@messageRemover.remove()}"></span> -->
+    <!-- </div>
+  </form>
+
+</body>
+
+</html>
